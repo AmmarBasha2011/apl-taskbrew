@@ -1,0 +1,20 @@
+{
+  "name": "taskbrew",
+  "package": "taskbrew",
+  "version": "1.0.0",
+  "title": "مكتبة taskbrew — مكتبة taskbrew للغة APL للغة APL",
+  "description": "مكتبة taskbrew للغة APL. كلمات عربية للغة APL تلف حزمة taskbrew.",
+  "entry": "taskbrew_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "taskbrew"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "taskbrew"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-taskbrew"
+}
